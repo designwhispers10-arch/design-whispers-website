@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Whispers</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAJcElEQVR4nO2aXYxVVxXH/2vvfc65H/M9MFOgQKEFLEONGgLYooVoYtpEY6ozsTVNYzSNghSIJj7euc8+1HYCjT7Y2i/JHVsTY0iMRjQWCi00rYFKoUwHGKYzwMwwd+7cez72XsuH4SuVBx/uGTS9v5ebe8/NOv/9P2uftb+ABg0aNGjQoEGDBg0afBqhNIMLQJBP/AKau6tcu0Agun6xgYiQpPxgbsakGfwfr/yofeXiLn32UpnJOq897+VqEcdXEE23+PkW40KVhF6Y8cIwXGmjoaEpJiIHACIgovSzIhWnRebivjW4c1PgmQWxcycSCitd+VwwPhk5P9AdktCSrK9bqjauaiIjTmYdq4ueceIMRjc+smciDW2fJPVUO1Da1pRXfteGb/9iCACO/GZ7J/mc2/Doc+ffHHzqs86rfNQWL41CN7k01pzzk+Bj6yVdFsr9+UTb6WKxyGnqU2kGF4C29u2tuET4eKnXFxEiP8ipshs7VNqd1Q5s4tyCdX3FeP2jA2d0DaPQvKy2sOOU0Tz70L0T94kU1LWMSoNUDQCuVgIA4VS7EJGwTSRuz5vA8V0bvvPscWslOvjiD7sKhYLa+MSeiZCTsdylya9u+tbACCvv/OF9V9YQQUQkFRNSN4AAIe1uiM8BfmaWIq3KR17d1kNQ3a0ZVS0Wi1wq9erNj+0ZJaB2eN+OTff3PT0JkcmDL29bTkSSRiakagBdre3xDFVmRhcJAKjY0lA4FRlwExnzoKfoc+v69lYAoLd3kAWg2M+8Q8C6Q6XdS7742LPjnu9l/vTiT/JpVIXUMwAAIpuLb/6+cOFacg6RsGgL9961bkIEUYCMxsNVB4yLc5+RQkFZqHPtOdcN3Kgw9WJeDDB+eF00WyMYHjZkeZI1/V08N3JjVAjw1QZqpS4HmjPHesLm+/uermlod6i0O1vvLJgXA26GAyPtixfoTY8PlEGoBcjom/s3EaS3d60AqDnQskTVugCgPGOnfS1tQH2zYN4NAICp6dpcY1m8JOKb6zwBoL+9MOwbiNagnLAsBoAtw21lktgH5kyql5bbYsA1jEOUmPx1A0QKBECyQfP9Fnyf0vinZiXHSwWfikVOSLvjpYJfTw23xYD2MCsAwFoZSq5YABgc7FVERT780o47oelesB4CVKuA9YXwjAcADknsN01m6qkl1cnQf8PyFZlwbuIz6I6+tGsRG7sBpC8z8WXP8xbFjlcuybS8DQCBa40uTCU+UL/J0u3pAt1zH9pBjYwgSwQ5+PK25c7wVtFKmPkiM2c8rUbE0dQkdBYATGhtzgvr+tDmvwrYWGzUJCIgR6IB4M1XnlpljN4sRFViKFbxKQPqCGPbAZEPDYwDgNyC2NZbz7wZcKnnfQEA41SlxUw6IohVOtTMX1GePMiO3mK4imMaMU4p7fm5KEw+IKMW3ByHXMarp67b0gVWPzwQvfHq9sVG7DdJSTsR3vezZBSoIkadVtpbrkjGyNe+ctKW08oAwIXxMiUurKvmeTfABDk6sm/nl7XSXxNBuziMspJZZ7Eq62FEwd5hPNXOTtjALBLCbFQJHQAs6W4RndWunnrmzYCFJ9YSAFhdbRbFy0XxCSj1R+3xh4ip20K9IbP+VD7Q7SI0zoTAKJpUSricTSwAeNkymWr0/2dA1twY7WXgx4rppHFkSNG4WNMZwf4LHN+FZtlci1WVnbBHPF1JIi2QeHlTEALA9PkFOtGZuq4Qzc9sEDq/padHAGC66rRoJyB0EvPdlZqcyK9yY1p7kU1kNJs1oTEU1SIoo1XVWRW+WxmzACDN1lMZV9dKkJoB1xdGf7drZda4FdTX5wCgSSeERC+FxshH+Piv+UzcnAxlHzJA1oG1D8AYE7a25kJyOucbNdHbW2IACGsStKi5qXW95gOpGUAEkVKvFufWC7MAgBQKyposM9FJFkTLcMca0X6nsnQmTji2lulKNQqmZ6vNYRhlmWRW4GIiEgBwcHr2zumwnjpTGQqLCBGRvI3F9xB4ofXkHQBEcyu8YwDG3t734wecQCntIoYY5XkgYQFZYmWsdbZNQWomDIYBoFAoqIyZMuvX70nqqTWlucDVvS4nqwQSiuhmAHLkt9tX+1l/SRK6yqLO3MmRqUqLA2WNDwYnXmI1kTHKsBMn+qzWCKaWNkUAsKXnUi5GUPdNk1S6wFz6l7QorIKijBDKB57f2eb5upUtO6VU84WJWo8GFmqYJmsRWCinFdgmLjRaZ5SRuxWktnVrca4EWmrhsilfi18vrXU34NrL79jUXwIIuonUwc2PDpwJ8ipvRbUyyJHH05Z5xkE5IAFp4wGUBYvnaWUiSsaYcG5mlsrAXPrnyfgPfP/nlXrrrbsB/f0FAoCkKbPEOX5hY98z7x7at+sLHS2ZZiZ3UlguR4mLM4aUR0gcIxLnDLMTZdgypElbvdIlwluG28oA8PXVMx3km+rc/sD/+KJof3+/AIDvaRGS8oEDBeN7zi/PVDo40V0M1gpUqQKXrJBSUM5Ax5GS0UTp0AousTKXhe0kFYssIuQUOk65cxNAfdMfSOEl2N/ff3X338VZMq1qfGIFQ03HihLN0mYU5Zgp8sVNIwiqHCcdnqLzW/v2jgEYO7V/RzBRdcu+9N3npgDgvdd/uhBBNNH3yKBLY8e47hlQLBZ5/zM7gkQhIM3kO/8DYSuUOFImOZtYnGYlswwTc+Q0lHTqYG50d2r/jmDiCq1p5vazAHD0D0/mQhflNz6yZyKt7fJ6GkAA6Ohruxa1dXMPEkpCxNMZLww3Prb3BJydJDYLnKE2k3gXIehWhGUK+sNqWWpHf/lk7mJF3dts7NC6vmJ8oFAwrpJb0YTOC0B6ZwXq+UIhAHK4tGPtRox9QH2DrlTq1cu4ex0S+mjT4wNlADjy+vZOiunzDspnLz6qIp9A1EHkfJOLT6//xq+qB55/IpPNNq+xlerQ5h/8eqaOGm8pum6xBMCx0s9amGurY5FJY3EJAEjrpUSqDLKtFtzqK0Uzs3R86/eeuXKstPueWnl6/FpD33h1+2LPmC6JeGjT4wNlAYhSPD+U0gmRgnp3sLyoyq5dMRSIktYmo8uzrMW46tQFOffwzoFIBPTW77d3aOsvzjQpN1uxvoOqRCdahrcWizbtxqfFf5gqpV59av+OoFTq1bf6X6nUq88d2p2dF3XzhQjoVie+bnHQ4RPX5++EWIMGDRo0aNCgQYMGDT69/BsxdcxVbtCP3wAAAABJRU5ErkJggg==">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --plum: #381932; --plum-light: #4a2244; --plum-deep: #220f1e;
+    --milk: #FFF3E6; --milk-warm: #f5e8d5; --gold: #C9A96E; --gold-light: #e2c898;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--milk); color: var(--plum); font-family: 'Inter', sans-serif; font-weight: 300; overflow-x: hidden; }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.4rem 4rem; background: rgba(56,25,50,0.96);
+    backdrop-filter: blur(12px); border-bottom: 1px solid rgba(201,169,110,0.15);
+  }
+  .logo { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 300; letter-spacing: 0.15em; color: var(--milk); text-decoration: none; cursor: pointer; display: flex; align-items: center; gap: 0.7rem; }
+  .logo-mark { width: 32px; height: 32px; border: 1.5px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--gold); font-style: italic; }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a { color: rgba(255,243,230,0.7); text-decoration: none; cursor: pointer; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; transition: color 0.3s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta { background: transparent; border: 1px solid var(--gold); color: var(--gold); padding: 0.35rem 1rem; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; transition: all 0.3s; font-family: 'Inter', sans-serif; text-decoration: none; margin-left: 2rem; }
+  .nav-cta:hover { background: var(--gold); color: var(--plum); }
+  .page { display: none; }
+  .page.active { display: block; }
+  .hero { min-height: 100vh; background: var(--plum); display: grid; grid-template-columns: 1fr 1fr; position: relative; overflow: hidden; }
+  .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 8rem 4rem 4rem 4rem; position: relative; z-index: 2; }
+  .hero-eyebrow { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem; white-space: nowrap; }
+  .hero-eyebrow::before { display: none; }
+  h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 5vw, 5.5rem); font-weight: 300; line-height: 1.05; color: var(--milk); margin-bottom: 1.5rem; }
+  h1 em { font-style: italic; color: var(--gold); }
+  .hero-desc { color: rgba(255,243,230,0.6); font-size: 0.9rem; line-height: 1.8; max-width: 380px; margin-bottom: 3rem; }
+  .hero-btns { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+  .btn-primary { background: var(--gold); color: var(--plum); padding: 0.8rem 2rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; border: none; cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.3s; text-decoration: none; display: inline-block; }
+  .btn-primary:hover { background: var(--gold-light); }
+  .btn-outline { background: transparent; color: var(--milk); padding: 0.8rem 2rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid rgba(255,243,230,0.3); cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.3s; text-decoration: none; display: inline-block; }
+  .btn-outline:hover { border-color: var(--milk); }
+  .hero-right { position: relative; overflow: hidden; }
+  .hero-img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.7); }
+  .hero-img-overlay { position: absolute; inset: 0; background: linear-gradient(to right, var(--plum) 0%, transparent 40%); }
+  .hero-bg-logo { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 85%; max-width: 700px; pointer-events: none; z-index: 1; opacity: 1; }
+  .section { padding: 6rem 4rem; }
+  .section-dark { background: var(--plum); }
+  .section-light { background: var(--milk); }
+  .section-header { margin-bottom: 4rem; }
+  .section-eyebrow { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem; }
+  .section-eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--gold); }
+  h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.5vw, 3.5rem); font-weight: 300; line-height: 1.1; }
+  .dark-text h2, .dark-text p { color: var(--milk); }
+  .dark-text .section-eyebrow { color: var(--gold); }
+  .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(255,243,230,0.1); }
+  .service-card { background: var(--plum-deep); padding: 2.5rem 2rem; transition: background 0.4s; }
+  .service-card:hover { background: var(--plum-light); }
+  .service-icon { width: 44px; height: 44px; border: 1px solid var(--gold); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--gold); }
+  .service-title { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 400; color: var(--milk); margin-bottom: 0.8rem; }
+  .service-desc { font-size: 0.8rem; line-height: 1.7; color: rgba(255,243,230,0.5); }
+  .portfolio-filter { display: flex; margin-bottom: 3rem; }
+  .filter-btn { background: transparent; border: 1px solid rgba(56,25,50,0.2); color: var(--plum); padding: 0.6rem 1.5rem; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.3s; margin-right: -1px; }
+  .filter-btn.active, .filter-btn:hover { background: var(--plum); color: var(--milk); border-color: var(--plum); }
+  .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .portfolio-item { position: relative; overflow: hidden; aspect-ratio: 4/3; cursor: pointer; }
+  .portfolio-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .portfolio-item:hover img { transform: scale(1.05); }
+  .portfolio-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(56,25,50,0.95) 0%, transparent 60%); opacity: 0; transition: opacity 0.4s; display: flex; flex-direction: column; justify-content: flex-end; padding: 1.5rem; }
+  .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+  .portfolio-cat { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+  .portfolio-name { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 300; color: var(--milk); }
+  .portfolio-item.hidden { display: none; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+  .about-img-wrap { position: relative; }
+  .about-img { width: 100%; height: 500px; object-fit: cover; }
+  .about-accent { position: absolute; bottom: -2rem; right: -2rem; width: 180px; height: 180px; border: 1px solid var(--gold); z-index: -1; }
+  .about-content p { font-size: 0.88rem; line-height: 1.9; color: rgba(56,25,50,0.7); margin-bottom: 1.2rem; }
+  .values-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+  .value-item { display: flex; align-items: flex-start; gap: 1rem; }
+  .value-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; margin-top: 0.4rem; flex-shrink: 0; }
+  .value-text h4 { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; margin-bottom: 0.2rem; }
+  .value-text p { font-size: 0.8rem; color: rgba(56,25,50,0.6); margin: 0; }
+  .founders-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 4rem; }
+  .founder-card { background: var(--milk-warm); padding: 2rem; }
+  .founder-img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; border: 2px solid var(--gold); }
+  .founder-name { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; }
+  .founder-title { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+  .founder-bio { font-size: 0.8rem; line-height: 1.7; color: rgba(56,25,50,0.65); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 6rem; }
+  .contact-detail { margin-bottom: 1.5rem; }
+  .contact-detail-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; }
+  .contact-detail-val { font-size: 0.85rem; color: rgba(255,243,230,0.7); line-height: 1.6; }
+  .form-group { margin-bottom: 1.2rem; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; background: rgba(255,243,230,0.05); border: 1px solid rgba(255,243,230,0.15); color: var(--milk); padding: 0.85rem 1rem; font-family: 'Inter', sans-serif; font-size: 0.82rem; outline: none; transition: border-color 0.3s; appearance: none; }
+  .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255,243,230,0.3); }
+  .form-group input:focus, .form-group textarea:focus { border-color: var(--gold); }
+  .form-group textarea { resize: vertical; min-height: 120px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-submit { background: var(--gold); color: var(--plum); padding: 0.9rem 2.5rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; border: none; cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.3s; width: 100%; margin-top: 0.5rem; }
+  .form-submit:hover { background: var(--gold-light); }
+  .toast { position: fixed; bottom: 2rem; right: 2rem; background: var(--plum-deep); border: 1px solid var(--gold); color: var(--milk); padding: 1rem 1.5rem; font-size: 0.82rem; z-index: 999; transform: translateY(100px); opacity: 0; transition: all 0.4s; pointer-events: none; }
+  .toast.show { transform: translateY(0); opacity: 1; }
+  footer { background: var(--plum-deep); padding: 3rem 4rem; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(201,169,110,0.15); }
+  .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 300; color: var(--milk); letter-spacing: 0.15em; }
+  .footer-links { display: flex; gap: 2rem; }
+  .footer-links a { color: rgba(255,243,230,0.4); text-decoration: none; cursor: pointer; font-size: 0.75rem; letter-spacing: 0.08em; transition: color 0.3s; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { font-size: 0.72rem; color: rgba(255,243,230,0.3); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+  .hero-left > * { animation: fadeUp 0.8s ease forwards; opacity: 0; }
+  .hero-left > *:nth-child(1) { animation-delay: 0.1s; }
+  .hero-left > *:nth-child(2) { animation-delay: 0.3s; }
+  .hero-left > *:nth-child(3) { animation-delay: 0.5s; }
+  .hero-left > *:nth-child(4) { animation-delay: 0.7s; }
+  .featured-grid { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 1rem; height: 520px; }
+  .feat-item { position: relative; overflow: hidden; cursor: pointer; }
+  .feat-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+  .feat-item:hover img { transform: scale(1.04); }
+  .feat-item:first-child { grid-row: 1 / 3; }
+  .feat-label { position: absolute; bottom: 1rem; left: 1rem; background: rgba(56,25,50,0.85); padding: 0.5rem 0.8rem; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--milk); }
+  .cta-strip { background: var(--gold); padding: 4rem; display: flex; justify-content: space-between; align-items: center; }
+  .cta-strip h3 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; color: var(--plum); }
+  .btn-dark { background: var(--plum); color: var(--milk); padding: 0.85rem 2rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; border: none; cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.3s; text-decoration: none; display: inline-block; }
+  .btn-dark:hover { background: var(--plum-deep); }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" data-page="home"><div class="logo-mark">D</div>Design Whispers</a>
+  <ul class="nav-links">
+    <li><a data-page="home">Home</a></li>
+    <li><a data-page="about">About</a></li>
+    <li><a data-page="portfolio">Portfolio</a></li>
+      </ul>
+  <a class="nav-cta" data-page="contact">Get In Touch</a>
+</nav>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active">
+  <section class="hero">
+    <div class="hero-bg-logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240.945 155.906" style="width:100%;height:100%;color:rgba(255,243,230,0.04);">
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000213084 -0.000191186 C -5.948684 -3.510119 -8.055422 -7.762681 -8.770697 -9.498102 C -10.873527 -14.583197 -10.865709 -21.810208 -10.482666 -24.128011 C -10.463123 -24.245269 -10.408403 -24.397705 -10.467032 -24.585318 C -11.014236 -26.363733 -19.445098 -25.030899 -19.617076 -28.736257 C -19.656162 -29.611784 -17.666682 -30.420865 -15.939079 -31.116597 C -12.046108 -32.691765 -8.755063 -33.035722 -8.129686 -33.09826 C -0.273389 -33.864347 3.65085 -34.24739 4.405211 -34.180944 C 15.654177 -33.168615 23.561285 -26.152668 25.370969 -23.647253 C 25.417873 -23.588623 26.426293 -22.185434 26.48883 -22.228429 C 26.54746 -22.271424 25.535131 -23.498726 25.019195 -24.941001 C 24.241382 -27.125911 24.456356 -30.198075 26.09797 -32.082023 C 27.129842 -33.26633 28.830085 -34.102771 32.050776 -34.184852 C 42.561015 -34.454546 55.682203 -26.375459 63.382155 -14.012541 C 63.886365 -13.20346 64.245957 -12.566357 64.402301 -12.288846 C 70.144042 -2.067843 70.257391 7.867831 70.214397 10.689844 C 70.14795 14.836874 69.921251 22.849515 64.914328 31.182661 C 58.359597 42.087669 48.064331 46.133076 44.554404 47.458093 C 39.590475 49.326406 35.478622 49.619552 27.254917 50.201934 C 14.235353 51.124365 -4.694022 50.033864 -6.320002 50.264471 C -6.648324 50.311375 -6.99619 50.303558 -7.691922 50.280106 C -8.356385 50.260563 -8.641713 50.21366 -8.712068 50.041681 C -8.79024 49.857977 -8.586993 49.611734 -8.520546 49.533562 C -7.824814 48.681486 -6.042491 48.919911 -3.927935 48.415701 C -2.810074 48.149916 -1.809471 47.911491 -1.070745 47.106319 C -0.077959 46.031452 -0.0935934 44.526639 -0.097502 43.979434 C -0.113136 40.997169 -0.0310558 23.728951 0.000213084 -0.000191186 " transform="matrix(0.999397, 0, 0, -0.999397, 96.620881, 86.92559)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.0000414891 -0.000354761 L -19.629057 5.604585 C -20.062912 5.725752 -20.051186 6.34722 -19.609514 6.448844 L -17.717749 6.890516 C -16.185576 7.246199 -14.594773 7.273559 -13.054783 6.968688 L 3.595875 3.677643 C 3.736585 3.646374 3.826483 3.505664 3.787397 3.364954 L 3.431714 1.973491 C 3.048671 0.464769 1.496954 -0.426393 -0.0000414891 -0.000354761 Z M -0.0000414891 -0.000354761 " transform="matrix(0.999397, 0, 0, -0.999397, 110.804729, 114.780895)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000671677 -0.000796534 L -21.44328 4.154051 C -21.884952 4.247857 -21.916221 4.865417 -21.482366 5.002218 C -21.482366 5.002218 -15.040984 5.400896 -13.481451 5.209374 L 4.767827 3.172991 C 4.908536 3.153448 5.006252 3.020555 4.9828 2.875937 C 4.9828 2.875937 1.523684 -0.317394 -0.000671677 -0.000796534 Z M -0.000671677 -0.000796534 " transform="matrix(0.999397, 0, 0, -0.999397, 116.238953, 109.03436)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.0000204995 -0.000565815 L -34.49737 4.963363 C -35.200919 5.08453 -35.322086 5.553562 -34.66544 5.600465 C -34.66544 5.600465 -24.143475 5.885794 -21.684962 5.549654 L 7.055012 1.801301 C 7.281711 1.770032 7.45369 1.656683 7.430238 1.555059 C 7.430238 1.555059 2.415498 -0.422695 -0.0000204995 -0.000565815 Z M -0.0000204995 -0.000565815 " transform="matrix(0.999397, 0, 0, -0.999397, 135.054708, 105.479903)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00172302 0.000292747 L -34.67496 3.514129 C -35.382417 3.604027 -35.523127 4.069151 -34.87039 4.143414 C -34.87039 4.143414 -24.367968 4.870415 -21.897729 4.639807 L 6.975137 2.095305 C 7.201836 2.075762 7.377724 1.966321 7.358181 1.864697 C 7.358181 1.864697 2.433338 -0.320213 -0.00172302 0.000292747 Z M -0.00172302 0.000292747 " transform="matrix(0.999397, 0, 0, -0.999397, 138.732191, 100.687793)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00142283 0.00126852 L -28.984793 2.932722 C -29.571084 3.010895 -29.688342 3.417389 -29.141137 3.487744 C -29.141137 3.487744 -20.354593 4.183476 -18.290849 3.988046 L 5.840879 1.885216 C 6.032401 1.869582 6.177019 1.775775 6.161385 1.685877 C 6.161385 1.685877 2.029989 -0.272334 0.00142283 0.00126852 Z M 0.00142283 0.00126852 " transform="matrix(0.999397, 0, 0, -0.999397, 142.381391, 95.887987)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00168026 0.000116114 C -0.00168026 0.000116114 -23.183618 1.817618 -22.663773 2.376548 C -22.827935 3.001925 -15.632192 3.345882 -13.822508 3.314613 L 5.231942 2.200661 C 5.384378 2.188935 5.501636 2.114672 5.486001 2.040408 C 5.732244 1.954419 2.472467 0.0235677 -0.00168026 0.000116114 Z M -0.00168026 0.000116114 " transform="matrix(0.999397, 0, 0, -0.999397, 145.33371, 91.37121)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00119855 0.000408479 L -19.905328 0.817307 C -20.323548 0.840759 -20.429081 1.03228 -20.049946 1.079184 C -20.049946 1.079184 -15.83647 1.888265 -14.37856 1.84527 L 4.554724 1.141721 C 4.687616 1.137813 4.793149 1.094818 4.78924 1.051823 C 5.015939 1.008829 2.260372 -0.241925 0.00119855 0.000408479 Z M 0.00119855 0.000408479 " transform="matrix(0.999397, 0, 0, -0.999397, 148.498802, 85.973064)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00178846 0.000820189 L -15.225806 0.64574 C -15.542403 0.665283 -15.620575 0.856805 -15.331338 0.903708 C -15.331338 0.903708 -12.10283 1.751875 -10.984969 1.720606 L 3.492505 1.17731 C 3.598037 1.17731 5.188839 -0.515116 -0.00178846 0.000820189 Z M -0.00178846 0.000820189 " transform="matrix(0.999397, 0, 0, -0.999397, 150.005694, 81.973476)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000133897 -0.000469565 L -12.515488 0.261407 C -12.777364 0.273133 -12.843811 0.425568 -12.605386 0.472472 C -12.605386 0.472472 -9.967077 1.219015 -9.052464 1.211198 L 2.849239 1.019676 C 2.93132 1.019676 4.268063 -0.328792 -0.000133897 -0.000469565 Z M -0.000133897 -0.000469565 " transform="matrix(0.999397, 0, 0, -0.999397, 151.027478, 78.472187)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00172473 -0.00177119 L -10.265722 0.209293 C -10.480695 0.217111 -10.535416 0.326552 -10.339985 0.35782 C -10.339985 0.35782 -8.178527 0.881574 -7.424166 0.873756 L 2.335621 0.717412 C 2.402067 0.717412 3.500386 -0.240196 -0.00172473 -0.00177119 Z M -0.00172473 -0.00177119 " transform="matrix(0.999397, 0, 0, -0.999397, 151.759536, 75.021667)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000782361 -0.000866566 L -9.01637 0.178929 C -9.192257 0.186746 -9.235252 0.296187 -9.078907 0.327456 C -9.078907 0.327456 -7.312218 0.855118 -6.698567 0.855118 L 1.255445 0.726134 C 1.310165 0.726134 2.854064 -0.231474 0.000782361 -0.000866566 Z M 0.000782361 -0.000866566 " transform="matrix(0.999397, 0, 0, -0.999397, 152.577343, 71.842884)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00030161 0.00146477 L -7.751066 -0.143154 C -7.903501 -0.143154 -7.942587 -0.0376213 -7.809695 0.00146477 C -7.809695 0.00146477 -6.312699 0.595573 -5.788946 0.615116 L 1.051113 0.77146 C 1.101925 0.77146 2.458211 -0.127519 -0.00030161 0.00146477 Z M -0.00030161 0.00146477 " transform="matrix(0.999397, 0, 0, -0.999397, 152.44952, 68.88037)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000487422 -0.000910701 L -6.194652 -0.106443 C -6.315819 -0.102534 -6.350996 0.0029979 -6.241555 0.0381754 C -6.241555 0.0381754 -5.04943 0.624466 -4.63121 0.640101 L 0.836929 0.765176 C 0.876015 0.765176 1.966516 -0.14162 0.000487422 -0.000910701 Z M 0.000487422 -0.000910701 " transform="matrix(0.999397, 0, 0, -0.999397, 152.171388, 66.370184)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000199906 -0.000466881 L -5.663369 -0.059096 C -5.77281 -0.0551874 -5.804079 0.050345 -5.706364 0.0855224 C -5.706364 0.0855224 -4.611954 0.663996 -4.228911 0.675722 L 0.766287 0.757803 C 0.801464 0.761711 1.798158 -0.156811 0.000199906 -0.000466881 Z M 0.000199906 -0.000466881 " transform="matrix(0.999397, 0, 0, -0.999397, 151.632613, 63.944846)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00105319 0.0000285698 L -4.738283 -0.105504 C -4.832089 -0.101595 -4.859449 -0.00778864 -4.777369 0.0273888 C -4.777369 0.0273888 -3.870572 0.551142 -3.546158 0.566776 L 0.632141 0.684034 C 0.66341 0.687943 1.507668 -0.121138 -0.00105319 0.0000285698 Z M -0.00105319 0.0000285698 " transform="matrix(0.999397, 0, 0, -0.999397, 151.110428, 61.496122)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000530218 0.0012635 L -4.302844 -0.0886344 C -4.384925 -0.0886344 -4.408376 0.00517211 -4.334113 0.0403496 C -4.334113 0.0403496 -3.513306 0.560194 -3.22016 0.575828 L 0.571187 0.681361 C 0.598547 0.685269 1.368542 -0.12772 0.000530218 0.0012635 Z M 0.000530218 0.0012635 " transform="matrix(0.999397, 0, 0, -0.999397, 150.511189, 59.438763)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00095755 -0.00094251 L -3.501153 -0.0673888 C -3.571508 -0.0634802 -3.591051 0.0303263 -3.528513 0.0615952 C -3.528513 0.0615952 -2.86405 0.58144 -2.625625 0.593165 L 0.462173 0.679155 C 0.485625 0.679155 1.11491 -0.133835 0.00095755 -0.00094251 Z M 0.00095755 -0.00094251 " transform="matrix(0.999397, 0, 0, -0.999397, 149.706074, 57.487339)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00116552 -0.000429619 L -2.143081 -0.0434243 C -2.186076 -0.0434243 -2.197802 -0.000429619 -2.162624 0.0191134 C -2.162624 0.0191134 -1.752221 0.269264 -1.603694 0.277081 L 0.284163 0.331802 C 0.299797 0.331802 0.68284 -0.0590587 -0.00116552 -0.000429619 Z M -0.00116552 -0.000429619 " transform="matrix(0.999397, 0, 0, -0.999397, 147.700384, 53.351133)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00163469 0.00131081 L -2.921363 0.0403969 C -2.976083 0.0403969 -2.991718 0.0873001 -2.940906 0.102935 C -2.940906 0.102935 -2.370249 0.337451 -2.170911 0.341359 L 0.40486 0.317908 C 0.424403 0.317908 0.924705 -0.0885871 -0.00163469 0.00131081 Z M -0.00163469 0.00131081 " transform="matrix(0.999397, 0, 0, -0.999397, 148.622727, 55.286466)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00191799 0.00160503 L -1.709978 0.0836857 C -1.745156 0.0875943 -1.749065 0.169675 -1.721704 0.193127 C -1.721704 0.193127 -1.373838 0.591804 -1.25658 0.591804 L 0.252141 0.537084 C 0.263867 0.537084 0.53747 -0.154739 -0.00191799 0.00160503 Z M -0.00191799 0.00160503 " transform="matrix(0.999397, 0, 0, -0.999397, 146.587854, 51.657854)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000201351 0.00124739 L -1.148929 0.0520593 C -1.17238 0.0559679 -1.176289 0.102871 -1.156746 0.118506 C -1.156746 0.118506 -0.926138 0.349113 -0.847966 0.349113 L 0.168271 0.313936 C 0.176089 0.313936 0.363702 -0.0925591 0.000201351 0.00124739 Z M 0.000201351 0.00124739 " transform="matrix(0.999397, 0, 0, -0.999397, 145.187299, 49.731715)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000841905 0.00091764 L -0.872461 0.0439123 C -0.888095 0.0478209 -0.892004 0.0947242 -0.876369 0.10645 C -0.876369 0.10645 -0.696574 0.340966 -0.637945 0.340966 L 0.128142 0.313606 C 0.135959 0.313606 0.27276 -0.0889803 -0.000841905 0.00091764 Z M -0.000841905 0.00091764 " transform="matrix(0.999397, 0, 0, -0.999397, 143.489123, 47.88373)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00173339 0.000361073 C -8.796537 5.898446 -19.166066 6.609812 -27.733729 4.252924 C -28.339563 4.288101 -29.512144 3.443842 -29.547322 2.439331 L -29.621585 -37.733313 C -16.594204 -32.292535 -4.731587 -26.652418 4.160489 -18.741401 C 8.201987 -13.417881 7.103669 -7.218833 0.00173339 0.000361073 Z M 0.00173339 0.000361073 " transform="matrix(0.999397, 0, 0, -0.999397, 137.982643, 43.187861)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000597906 -0.000355961 C 0.344555 0.187257 0.125673 0.85172 -0.487978 1.852323 C -0.992188 1.375473 -1.109446 0.351419 -1.093812 0.120811 C -1.062543 -0.254415 -2.117866 -1.270653 -1.777817 -2.271256 C -1.719188 -2.443234 -3.095017 -2.861455 -3.997905 -4.030128 C -5.025868 -5.362962 -6.804284 -5.953162 -4.916427 -6.039151 C -4.717089 -6.050877 -4.044808 -9.717148 -3.399889 -13.434232 C -3.243544 -14.313668 -3.208367 -14.524733 -2.880044 -14.712346 C -2.539995 -14.907776 -1.183709 -16.244519 -1.605839 -16.822993 C -2.203855 -17.651617 -2.043603 -18.585774 -1.652742 -18.855467 C -1.269699 -19.121253 -1.68792 -23.061127 -1.684011 -25.660349 C -1.668377 -34.614963 -1.652742 -43.671202 -2.352382 -43.952621 C -3.349077 -44.355208 -2.657254 -47.415645 -2.766695 -47.274936 C -2.766695 -47.274936 2.169874 -44.390385 2.482562 -44.394294 C 2.771799 -44.394294 1.829825 -43.968256 1.556223 -43.022373 C 1.360793 -42.346185 1.552314 -41.341673 1.556223 -40.645941 C 1.567949 -38.289052 1.622669 -38.175703 1.595309 -37.683219 C 1.571857 -37.182917 1.771196 -36.452008 1.626578 -35.713282 C 1.548406 -35.302878 1.521045 -35.001915 1.489776 -34.857297 C 1.03247 -32.723199 1.118459 -27.294146 0.997292 -23.522342 C 0.989475 -23.295643 0.966023 -22.861788 0.977749 -22.26768 C 1.005109 -21.255351 1.126276 -20.606522 1.149728 -19.172064 C 1.153636 -18.800747 1.896271 -17.518724 1.380336 -17.120047 C 0.985566 -16.819084 1.063739 -15.17747 2.044798 -14.720163 C 2.412207 -14.548184 2.775708 -14.114329 2.771799 -13.594485 C 2.728804 -11.147698 3.866208 -8.720454 4.081182 -6.758334 C 4.202348 -5.62093 4.651838 -5.831995 4.827725 -5.386414 C 4.921532 -5.308242 0.856582 -2.810643 0.950389 -2.193083 C 1.145819 -0.907152 -0.104934 0.0191871 0.000597906 -0.000355961 Z M 0.000597906 -0.000355961 " transform="matrix(0.999397, 0, 0, -0.999397, 119.99159, 40.198863)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000951079 0.00102835 C -0.000951079 -1.206731 0.0967641 -2.183882 0.217931 -2.183882 C 0.335189 -2.183882 0.432904 -1.206731 0.432904 0.00102835 C 0.432904 1.208787 0.335189 2.185939 0.217931 2.185939 C 0.0967641 2.185939 -0.000951079 1.208787 -0.000951079 0.00102835 Z M -0.000951079 0.00102835 " transform="matrix(0.999397, 0, 0, -0.999397, 120.606419, 78.38384)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00173382 0.000674078 C -0.00173382 -0.972569 -0.103358 -1.758198 -0.228433 -1.758198 C -0.353508 -1.758198 -0.455132 -0.972569 -0.455132 0.000674078 C -0.455132 0.973917 -0.353508 1.759546 -0.228433 1.759546 C -0.103358 1.759546 -0.00173382 0.973917 -0.00173382 0.000674078 Z M -0.00173382 0.000674078 " transform="matrix(0.999397, 0, 0, -0.999397, 119.298608, 79.043642)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000710311 -0.000543955 C -0.000710311 -1.294292 0.687204 -2.720933 0.132182 -2.631035 C -0.0593394 -2.603675 -0.121877 -1.212212 -0.0984254 -2.564589 C -0.0788824 -3.604278 -0.602636 -1.47018 -0.766797 -0.34841 C -0.891872 0.507575 -1.634507 2.106194 -0.8137 1.625436 C -0.289947 1.324473 -0.719894 2.653399 -0.434565 2.633856 C 0.124365 2.590861 -0.000710311 1.293204 -0.000710311 -0.000543955 Z M -0.000710311 -0.000543955 " transform="matrix(0.999397, 0, 0, -0.999397, 117.71946, 51.042425)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00173477 0.000867296 C -0.216708 -1.480494 -0.341783 -2.887592 -0.728735 -2.997033 C -1.029698 -3.083022 -1.756698 -1.515672 -2.096747 0.000867296 C -2.495425 1.806643 -0.88508 3.27237 -0.287063 3.045671 C 0.252325 2.838515 0.23669 1.611213 -0.00173477 0.000867296 Z M -0.00173477 0.000867296 " transform="matrix(0.999397, 0, 0, -0.999397, 120.841577, 50.403211)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00118021 -0.00184637 C 0.143438 1.225456 -0.0832609 1.811746 -0.14189 1.663219 C -0.19661 1.52251 -0.419401 0.908859 -0.419401 -0.025298 C -0.419401 -0.959455 -0.657826 -1.670821 -0.501482 -1.686455 C -0.485847 -1.686455 -0.118438 -1.002449 -0.00118021 -0.00184637 Z M -0.00118021 -0.00184637 " transform="matrix(0.999397, 0, 0, -0.999397, 121.864461, 49.998155)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000965511 0.00137998 C -0.000965511 1.048886 0.0967496 1.897053 0.217916 1.897053 C 0.335175 1.897053 0.43289 1.048886 0.43289 0.00137998 C 0.43289 -1.050035 0.335175 -1.898202 0.217916 -1.898202 C 0.0967496 -1.898202 -0.000965511 -1.050035 -0.000965511 0.00137998 Z M -0.000965511 0.00137998 " transform="matrix(0.999397, 0, 0, -0.999397, 88.188465, 100.513098)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000844809 -0.000364438 L -0.806017 -1.344925 C -0.872464 -1.454366 -0.907641 -1.587258 -0.907641 -1.720151 L -0.845104 -6.918596 L -0.0711997 -6.215047 C 0.030424 -6.125149 0.0851445 -5.992256 0.0851445 -5.855455 Z M -0.000844809 -0.000364438 " transform="matrix(0.999397, 0, 0, -0.999397, 89.922719, 95.40198)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00115334 -0.00184851 L -1.065896 -1.385495 C -1.128434 -1.467575 -1.163611 -1.565291 -1.159702 -1.666914 L -1.112799 -8.397532 L 0.153589 -7.326575 Z M 0.00115334 -0.00184851 " transform="matrix(0.999397, 0, 0, -0.999397, 91.690254, 92.89659)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000601042 -0.000536135 L -1.337344 -1.368548 C -1.399882 -1.450629 -1.435059 -1.548344 -1.435059 -1.653876 L -1.337344 -9.103678 L -0.0592301 -8.142161 C 0.0814797 -8.03272 0.167469 -7.860741 0.16356 -7.684854 Z M -0.000601042 -0.000536135 " transform="matrix(0.999397, 0, 0, -0.999397, 93.664663, 90.804152)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00105722 0.000551328 L -1.685666 -1.344009 C -1.748204 -1.42609 -1.783381 -1.527713 -1.779473 -1.629337 L -1.685666 -9.622435 L -0.223848 -8.731273 C -0.0792293 -8.621832 0.00285138 -8.449853 -0.00105722 -8.270057 Z M -0.00105722 0.000551328 " transform="matrix(0.999397, 0, 0, -0.999397, 96.0909, 88.94977)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000923097 0.00148662 L -2.47507 -1.175004 C -2.541516 -1.253176 -2.572785 -1.354799 -2.572785 -1.456423 L -2.428167 -10.242968 L -0.110364 -9.504241 C 0.0303457 -9.3948 0.116335 -9.22673 0.112426 -9.046934 Z M -0.000923097 0.00148662 " transform="matrix(0.999397, 0, 0, -0.999397, 110.950141, 80.899923)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000784955 0.000488925 L -2.701631 -1.269808 C -2.764169 -1.351888 -2.799346 -1.453512 -2.799346 -1.555136 L -2.693814 -10.529293 L -0.235301 -9.645949 C -0.0906829 -9.536508 -0.00860217 -9.368438 -0.0125108 -9.188642 Z M -0.000784955 0.000488925 " transform="matrix(0.999397, 0, 0, -0.999397, 114.371878, 79.309082)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00178033 0.000904002 L -2.597094 -1.218581 C -2.659632 -1.296753 -2.690901 -1.398377 -2.690901 -1.5 L -2.589277 -10.474158 L -0.326195 -9.555636 C -0.396549 -9.407109 -0.384824 -9.090512 -0.408275 -8.719194 C -0.447361 -8.156355 -0.509899 -8.039097 -0.474722 -7.710774 C -0.396549 -6.96423 -0.162033 -6.284133 0.0881176 -6.233321 C 0.592328 -6.127789 0.0216713 -1.89477 -0.00178033 0.000904002 Z M -0.00178033 0.000904002 " transform="matrix(0.999397, 0, 0, -0.999397, 117.552561, 77.895435)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00119988 0.000266582 L 1.677992 0.617826 C 1.799158 0.649095 1.885148 0.758536 1.885148 0.883611 L 1.955502 9.830409 L -0.882145 8.431128 L -1.061941 2.603398 C -1.198742 1.239294 -0.686715 0.535745 0.00119988 0.000266582 Z M 0.00119988 0.000266582 " transform="matrix(0.999397, 0, 0, -0.999397, 122.533957, 84.539329)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.000738294 0.0011516 L -2.087933 -1.179247 C -2.256003 -1.276962 -2.361536 -1.456758 -2.357627 -1.64828 L -2.291181 -9.809447 L 0.413574 -8.433618 L 0.31195 -0.178644 C 0.308042 -0.0223 0.136063 0.0793237 -0.000738294 0.0011516 Z M -0.000738294 0.0011516 " transform="matrix(0.999397, 0, 0, -0.999397, 127.375738, 73.380057)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.000334269 0.000796034 L -2.309651 -1.218689 C -2.477721 -1.312495 -2.579345 -1.492291 -2.579345 -1.683813 L -2.465996 -9.62219 L 0.238759 -8.246361 L 0.309114 -0.179 C 0.309114 -0.0226556 0.137135 0.0789681 0.000334269 0.000796034 Z M 0.000334269 0.000796034 " transform="matrix(0.999397, 0, 0, -0.999397, 130.812166, 71.543764)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00180858 -0.00156932 L -1.98738 -1.06471 C -2.15545 -1.158516 -2.260982 -1.338312 -2.257074 -1.529834 L -2.15545 -8.870194 L -0.169879 -8.04157 C 0.209256 -7.826597 0.439864 -7.427919 0.439864 -6.994064 L 0.31088 -0.177457 C 0.31088 -0.0211123 0.138901 0.0766028 -0.00180858 -0.00156932 Z M -0.00180858 -0.00156932 " transform="matrix(0.999397, 0, 0, -0.999397, 133.79087, 69.846088)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00094739 -0.00185278 L -1.765742 -1.268241 C -1.933812 -1.365956 -2.035436 -1.541843 -2.035436 -1.737273 L -1.941629 -8.194289 L -0.198391 -7.572821 C 0.180743 -7.357848 0.411351 -6.95917 0.411351 -6.521406 L 0.309727 -0.17774 C 0.309727 -0.0213958 0.137749 0.0763193 0.00094739 -0.00185278 Z M 0.00094739 -0.00185278 " transform="matrix(0.999397, 0, 0, -0.999397, 136.627959, 67.931742)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00053868 0.0016605 L -1.426102 -1.159195 C -1.594172 -1.25691 -1.699705 -1.432798 -1.695796 -1.624319 L -1.652801 -7.483318 L -0.456768 -7.287888 C -0.0776334 -7.076823 0.156883 -6.674237 0.152974 -6.240382 L 0.313227 -0.178135 C 0.309318 -0.0217911 0.13734 0.0798326 0.00053868 0.0016605 Z M 0.00053868 0.0016605 " transform="matrix(0.999397, 0, 0, -0.999397, 139.257274, 66.068066)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M -0.00194332 -0.000432461 L -1.373864 -1.262912 C -1.541934 -1.356718 -1.643557 -1.536514 -1.643557 -1.728036 L -1.541934 -6.899121 C -1.541934 -6.899121 -1.147165 -6.590341 -0.65468 -6.301104 C -0.158288 -6.015776 0.345923 -0.0551529 -0.00194332 -0.000432461 Z M -0.00194332 -0.000432461 " transform="matrix(0.999397, 0, 0, -0.999397, 141.673817, 63.929255)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.0000589945 -0.00130197 L -0.867651 -1.271599 C -1.031813 -1.373222 -1.129528 -1.553018 -1.121711 -1.748448 L -1.03963 -5.664871 C -1.03963 -5.664871 -0.660495 -5.340457 -0.175828 -5.039494 C 0.308839 -4.734623 0.347925 -0.0442966 0.0000589945 -0.00130197 Z M 0.0000589945 -0.00130197 " transform="matrix(0.999397, 0, 0, -0.999397, 143.26166, 62.053386)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.00175776 -0.00139758 L -0.490726 -0.615049 C -0.584533 -0.661952 -0.639253 -0.75185 -0.635345 -0.841748 L -0.600167 -2.725695 C -0.600167 -2.725695 -0.385194 -2.569351 -0.111592 -2.424733 C 0.162011 -2.276206 0.193279 -0.0209406 0.00175776 -0.00139758 Z M 0.00175776 -0.00139758 " transform="matrix(0.999397, 0, 0, -0.999397, 144.43965, 60.553291)"/>
+    <path fill="none" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="currentColor"  stroke-miterlimit="10" d="M 0.0000256539 0.00187615 C -0.0117002 -10.090142 4.877965 -17.340605 14.399327 -17.12954 C 18.991938 -17.027917 23.18978 -15.945233 25.312153 -15.022802 C 27.895741 -13.901032 33.242713 -10.191766 36.420409 -6.021284 C 36.545484 -5.861032 36.549393 -5.544435 37.835324 -4.32495 C 38.085475 -4.090433 39.21897 -3.359524 39.625465 -3.941906 C 39.867799 -4.293681 40.024143 -4.797891 39.559019 -7.068791 C 39.203336 -8.815937 39.058717 -10.48882 38.718669 -12.916064 C 38.558416 -14.053468 38.527147 -14.659302 38.91019 -15.022802 C 39.551202 -15.632545 40.938756 -15.163512 41.783015 -14.831281 C 49.174187 -11.938913 54.036492 -6.982801 54.036492 -6.982801 C 56.209677 -4.770531 59.129405 -1.753088 61.88888 3.105309 C 68.521783 14.772495 68.060568 26.205165 67.759605 31.82574 C 67.32575 40.022085 65.469163 43.043436 65.226829 44.133937 C 64.108968 49.090049 54.396084 56.82127 51.386458 58.216642 " transform="matrix(0.999397, 0, 0, -0.999397, 86.503881, 101.287031)"/>
+    </svg>
+  </div>
+    <div class="hero-left">
+      <div class="hero-eyebrow">&#8226; Interiors &#8226; Architecture &#8226; Furniture &#8226; Photography</div>
+      <h1>Don't worry &mdash;<br>we design spaces<br>that <em>whisper</em><br>your story</h1>
+      <p class="hero-desc">We design spaces that don't shout &mdash; they whisper through detail, function, the furniture within them, and the way they're seen and lived in.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" data-page="portfolio">View Portfolio</a>
+        <a class="btn-outline" data-page="about">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900&q=80" alt="Interior design">
+      <div class="hero-img-overlay"></div>
+    </div>
+  </section>
+
+  <section class="section section-dark dark-text">
+    <div class="section-header">
+      <div class="section-eyebrow">What We Do</div>
+      <h2>Our services</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">&#9672;</div>
+        <div class="service-title">Interior Design</div>
+        <p class="service-desc">Bespoke interiors tailored to your lifestyle &mdash; from concept to completion with meticulous attention to detail.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#11041;</div>
+        <div class="service-title">Architecture</div>
+        <p class="service-desc">Structural design that harmonizes form and function, creating spaces that endure and inspire.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#9678;</div>
+        <div class="service-title">Photography</div>
+        <p class="service-desc">Capturing your spaces in their finest light &mdash; architectural and interior photography that tells a story.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#10022;</div>
+        <div class="service-title">Event Planning</div>
+        <p class="service-desc">Transforming venues into immersive experiences with our signature design sensibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light">
+    <div class="section-header">
+      <div class="section-eyebrow" style="color:var(--gold)">Selected Works</div>
+      <h2>Featured projects</h2>
+    </div>
+    <div class="featured-grid">
+      <div class="feat-item">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80" alt="Project 1">
+        <div class="feat-label">The Meridian Penthouse</div>
+      </div>
+      <div class="feat-item">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=80" alt="Project 2">
+        <div class="feat-label">Kestrel Residence</div>
+      </div>
+      <div class="feat-item">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Project 3">
+        <div class="feat-label">Volta Studio Loft</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h3>Ready to transform your space?</h3>
+    <a class="btn-dark" data-page="contact">Start a Conversation</a>
+  </div>
+
+  <footer>
+    <div class="footer-logo">Design Whispers</div>
+    <div class="footer-links">
+      <a data-page="home">Home</a>
+      <a data-page="about">About</a>
+      <a data-page="portfolio">Portfolio</a>
+      <a data-page="contact">Contact</a>
+    </div>
+    <div class="footer-copy">&copy; 2025 Design Whispers</div>
+  </footer>
+</div>
+
+<!-- ABOUT PAGE -->
+<div id="about" class="page">
+  <div style="height:80px;background:var(--plum)"></div>
+  <section class="section section-light">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <img class="about-img" src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Studio">
+        <div class="about-accent"></div>
+      </div>
+      <div class="about-content">
+        <div class="section-eyebrow" style="color:var(--gold)">Our Story</div>
+        <h2 style="margin-bottom:1.5rem">Spaces that speak<br><em style="font-family:'Cormorant Garamond',serif;font-style:italic">volumes</em></h2>
+        <p>Design Whispers began in July 2025 with a simple belief that good design doesn&rsquo;t need to shout &mdash; it reveals itself over time.</p>
+        <p>What started as an independent interior practice has grown into a collaborative studio, bringing together architecture and interiors under one shared vision.</p>
+        <p>As a young studio, we are constantly learning, building, and refining &mdash; approaching every project as a layered experience where space, material, light, and detail come together to feel natural, intuitive, and personal.</p>
+        <p>We don&rsquo;t chase trends. We refine ideas. We don&rsquo;t impose design. We interpret it.</p>
+        <p>From residences to evolving spaces, our work is grounded in clarity, practicality, and a quiet confidence &mdash; creating environments that don&rsquo;t shout, but whisper their presence over time.</p>
+        <div class="values-list">
+          <div class="value-item"><div class="value-dot"></div><div class="value-text"><h4>Excellence</h4><p>Uncompromising standards in every detail, material, and finish.</p></div></div>
+          <div class="value-item"><div class="value-dot"></div><div class="value-text"><h4>Collaboration</h4><p>Deep partnerships with clients to realise their unique vision.</p></div></div>
+          <div class="value-item"><div class="value-dot"></div><div class="value-text"><h4>Innovation</h4><p>Pushing boundaries while honoring the language of space.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark dark-text">
+    <div class="section-header">
+      <div class="section-eyebrow">The Team</div>
+      <h2>Meet our founders</h2>
+    </div>
+    <div class="founders-grid" style="background:transparent">
+      <div class="founder-card">
+        <img class="founder-img" src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=200&q=80" alt="Annsweeta Dcosta">
+        <div class="founder-name" style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--plum)">Annsweeta Dcosta</div>
+        <div class="founder-title">Founder &amp; Principal Interior Designer</div>
+        <p class="founder-bio">Annsweeta leads the studio&rsquo;s interior design practice, bringing a refined sensitivity to space, material, and the lived experience of every project.</p>
+      </div>
+      <div class="founder-card">
+        <img class="founder-img" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80" alt="Joshua Gujjar">
+        <div class="founder-name" style="font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--plum)">Joshua Gujjar</div>
+        <div class="founder-title">Partner &amp; Principal Architect</div>
+        <p class="founder-bio">Joshua brings architectural rigour and a thoughtful approach to structure and form, grounding every project in clarity and long-term relevance.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">Design Whispers</div>
+    <div class="footer-links">
+      <a data-page="home">Home</a>
+      <a data-page="about">About</a>
+      <a data-page="portfolio">Portfolio</a>
+      <a data-page="contact">Contact</a>
+    </div>
+    <div class="footer-copy">&copy; 2025 Design Whispers</div>
+  </footer>
+</div>
+
+<!-- PORTFOLIO PAGE -->
+<div id="portfolio" class="page">
+  <div style="height:80px;background:var(--plum)"></div>
+  <section class="section section-light">
+    <div class="section-header">
+      <div class="section-eyebrow" style="color:var(--gold)">Our Work</div>
+      <h2>Portfolio</h2>
+    </div>
+    <div class="portfolio-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="interior">Interior Design</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item" data-cat="interior">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" alt="Meridian Penthouse">
+        <div class="portfolio-overlay"><div class="portfolio-cat">Interior Design</div><div class="portfolio-name">The Meridian Penthouse</div></div>
+      </div>
+      <div class="portfolio-item" data-cat="architecture">
+        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80" alt="Obsidian Tower">
+        <div class="portfolio-overlay"><div class="portfolio-cat">Architecture</div><div class="portfolio-name">Obsidian Tower</div></div>
+      </div>
+      <div class="portfolio-item" data-cat="interior">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=80" alt="Kestrel Residence">
+        <div class="portfolio-overlay"><div class="portfolio-cat">Interior Design</div><div class="portfolio-name">Kestrel Residence</div></div>
+      </div>
+      <div class="portfolio-item" data-cat="architecture">
+        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Pavilion House">
+        <div class="portfolio-overlay"><div class="portfolio-cat">Architecture</div><div class="portfolio-name">Pavilion House</div></div>
+      </div>
+      <div class="portfolio-item" data-cat="interior">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Volta Studio">
+        <div class="portfolio-overlay"><div class="portfolio-cat">Interior Design</div><div class="portfolio-name">Volta Studio Loft</div></div>
+      </div>
+      <div class="portfolio-item" data-cat="architecture">
+        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Garden Villa">
+        <div class="portfolio-overlay"><div class="portfolio-cat">Architecture</div><div class="portfolio-name">Garden Villa, Goa</div></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-logo">Design Whispers</div>
+    <div class="footer-links">
+      <a data-page="home">Home</a>
+      <a data-page="about">About</a>
+      <a data-page="portfolio">Portfolio</a>
+      <a data-page="contact">Contact</a>
+    </div>
+    <div class="footer-copy">&copy; 2025 Design Whispers</div>
+  </footer>
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="contact" class="page">
+  <div style="height:80px;background:var(--plum)"></div>
+  <section class="section section-dark dark-text">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-eyebrow">Get In Touch</div>
+        <h2 style="margin-bottom:2.5rem;font-size:2.8rem">Let's create something<br><em style="font-style:italic">remarkable</em></h2>
+        <div class="contact-detail">
+          <div class="contact-detail-label">Studio</div>
+          <div class="contact-detail-val">Mumbai, Maharashtra</div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-val"><a href="mailto:designwhispers.10@gmail.com" style="color:rgba(255,243,230,0.7);text-decoration:none;border-bottom:1px solid rgba(201,169,110,0.4);transition:color 0.3s;" onmouseover="this.style.color='#C9A96E';this.style.borderColor='#C9A96E'" onmouseout="this.style.color='rgba(255,243,230,0.7)';this.style.borderColor='rgba(201,169,110,0.4)'">designwhispers.10@gmail.com</a></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-label">Phone</div>
+          <div class="contact-detail-val">+91 92847 13385<br>+91 99300 37985</div>
+        </div>
+      </div>
+      <form action="https://formspree.io/f/xykljqld" method="POST">
+        <div class="form-row">
+          <div class="form-group"><input type="text" name="name" placeholder="Your Name"></div>
+          <div class="form-group"><input type="email" name="email" placeholder="Email Address"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><input type="tel" name="phone" placeholder="Phone (optional)"></div>
+          <div class="form-group">
+            <select name="subject" style="width:100%;background:rgba(255,243,230,0.05);border:1px solid rgba(255,243,230,0.15);color:rgba(255,243,230,0.5);padding:0.85rem 1rem;font-family:'Inter',sans-serif;font-size:0.82rem;outline:none;">
+              <option value="" style="background:#fff;color:#381932;">Subject</option>
+              <option style="background:#fff;color:#381932;">Interior Design Enquiry</option>
+              <option style="background:#fff;color:#381932;">Architecture Project</option>
+              <option style="background:#fff;color:#381932;">Photography</option>
+              <option style="background:#fff;color:#381932;">Event Planning</option>
+              <option style="background:#fff;color:#381932;">General</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><textarea name="message" placeholder="Tell us about your project..."></textarea></div>
+        <button type="submit" class="form-submit" id="submitBtn">Send Message</button>
+      </form>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-logo">Design Whispers</div>
+    <div class="footer-links">
+      <a data-page="home">Home</a>
+      <a data-page="about">About</a>
+      <a data-page="portfolio">Portfolio</a>
+      <a data-page="contact">Contact</a>
+    </div>
+    <div class="footer-copy">&copy; 2025 Design Whispers</div>
+  </footer>
+</div>
+
+<div class="toast" id="toast">&#10003; Message sent &mdash; we'll be in touch shortly.</div>
+
+<script>
+function showPage(id) {
+  var pages = document.querySelectorAll('.page');
+  for (var i = 0; i < pages.length; i++) {
+    pages[i].classList.remove('active');
+  }
+  var target = document.getElementById(id);
+  if (target) { target.classList.add('active'); window.scrollTo(0,0); }
+}
+
+window.addEventListener('load', function() {
+  var navEls = document.querySelectorAll('[data-page]');
+  for (var i = 0; i < navEls.length; i++) {
+    (function(el) {
+      el.addEventListener('click', function(e) {
+        e.preventDefault();
+        showPage(el.getAttribute('data-page'));
+      });
+    })(navEls[i]);
+  }
+
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  for (var j = 0; j < filterBtns.length; j++) {
+    (function(btn) {
+      btn.addEventListener('click', function() {
+        var cat = btn.getAttribute('data-filter');
+        var allBtns = document.querySelectorAll('.filter-btn');
+        for (var k = 0; k < allBtns.length; k++) { allBtns[k].classList.remove('active'); }
+        btn.classList.add('active');
+        var items = document.querySelectorAll('.portfolio-item');
+        for (var m = 0; m < items.length; m++) {
+          if (cat === 'all' || items[m].getAttribute('data-cat') === cat) {
+            items[m].classList.remove('hidden');
+          } else {
+            items[m].classList.add('hidden');
+          }
+        }
+      });
+    })(filterBtns[j]);
+  }
+
+  var submitBtn = document.getElementById('submitBtn');
+  if (submitBtn) {
+    submitBtn.addEventListener('click', function() {
+      var toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(function() { toast.classList.remove('show'); }, 3500);
+    });
+  }
+});
+</script>
+</body>
+</html>
